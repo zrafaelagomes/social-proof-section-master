@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap');
+
+/* --------- RESET GLOBAL --------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --------- CONFIGURAÇÃO GERAL --------- */
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(300, 43%, 22%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* 🌄 Padrões de fundo */
+  background-image: url("./images/bg-pattern-top-desktop.svg"),
+                    url("./images/bg-pattern-bottom-desktop.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: top left, bottom right;
+  background-size: auto;
+}
+
+/* --------- CONTAINER PRINCIPAL --------- */
+.container {
+  max-width: 110rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "intro ratings"
+    "testimonials testimonials";
+  gap: 6rem;
+  align-items: center;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/* --------- SEÇÃO INTRO --------- */
+.intro {
+  grid-area: intro;
+}
+
+.intro h1 {
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1;
+  max-width: 40rem;
+}
+
+.intro p {
+  color: hsl(303, 10%, 53%);
+  max-width: 42rem;
+  margin-top: 1.6rem;
+  line-height: 1.5;
+  font-size: 1.8rem;
+}
+
+/* --------- SEÇÃO DE AVALIAÇÕES --------- */
+.ratings {
+  grid-area: ratings;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  justify-content: center;
+}
+
+.rating {
+  background-color: hsl(300, 24%, 96%);
+  padding: 2rem 3rem;
+  border-radius: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: hsl(300, 43%, 22%);
+  width: 40rem;
+  gap: 1.6rem;
+  box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.03);
+}
+
+.rating span {
+    padding-left: 2rem;
+}
+
+/* bloco das estrelas */
+.stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.stars img {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+/* escadinha visual */
+.rating:nth-child(2) {
+  margin-left: 2rem;
+}
+.rating:nth-child(3) {
+  margin-left: 4rem;
+}
+
+/* --------- SEÇÃO DE TESTEMUNHOS --------- */
+.testimonials {
+  grid-area: testimonials;
+  display: flex;
+  gap: 2.4rem;
+  margin-top: 4rem;
+}
+
+/* Cada card de depoimento */
+.card {
+  background-color: hsl(300, 43%, 22%);
+  color: white;
+  padding: 3rem;
+  border-radius: 0.8rem;
+  flex: 1;
+  min-width: 25rem;
+}
+
+/* Escadinha dos cards */
+.card:nth-child(2) {
+  margin-top: 1rem;
+}
+.card:nth-child(3) {
+  margin-top: 2rem;
+}
+
+/* Perfil (foto + nome) */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.profile img {
+  width: 4rem;
+  border-radius: 50%;
+}
+
+.profile h3 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.profile p {
+  color: hsl(333, 80%, 67%);
+  margin-top: 0.5rem;
+  font-weight: 100;
+  font-size: 1.6rem;
+}
+
+/* Texto da citação */
+blockquote {
+  margin-top: 1.6rem;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: hsl(300, 24%, 96%);
+}
